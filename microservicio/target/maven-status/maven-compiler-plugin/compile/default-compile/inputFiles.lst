@@ -1,0 +1,13 @@
+C:\Users\Vander\Desktop\Ejercicio\microservicio\src\main\java\com\ejercicio\microservicio\config\SwaggerConfig.java
+C:\Users\Vander\Desktop\Ejercicio\microservicio\src\main\java\com\ejercicio\microservicio\controller\UsersController.java
+C:\Users\Vander\Desktop\Ejercicio\microservicio\src\main\java\com\ejercicio\microservicio\MicroservicioApplication.java
+C:\Users\Vander\Desktop\Ejercicio\microservicio\src\main\java\com\ejercicio\microservicio\model\Addresses.java
+C:\Users\Vander\Desktop\Ejercicio\microservicio\src\main\java\com\ejercicio\microservicio\model\Notifications.java
+C:\Users\Vander\Desktop\Ejercicio\microservicio\src\main\java\com\ejercicio\microservicio\model\PaymentMethod.java
+C:\Users\Vander\Desktop\Ejercicio\microservicio\src\main\java\com\ejercicio\microservicio\model\Preferences.java
+C:\Users\Vander\Desktop\Ejercicio\microservicio\src\main\java\com\ejercicio\microservicio\model\User.java
+C:\Users\Vander\Desktop\Ejercicio\microservicio\src\main\java\com\ejercicio\microservicio\repository\UserRepository.java
+C:\Users\Vander\Desktop\Ejercicio\microservicio\src\main\java\com\ejercicio\microservicio\service\GlobalExceptionHandler.java
+C:\Users\Vander\Desktop\Ejercicio\microservicio\src\main\java\com\ejercicio\microservicio\service\KafkaConsumerService.java
+C:\Users\Vander\Desktop\Ejercicio\microservicio\src\main\java\com\ejercicio\microservicio\service\KafkaProducerService.java
+C:\Users\Vander\Desktop\Ejercicio\microservicio\src\main\java\com\ejercicio\microservicio\service\UserService.java

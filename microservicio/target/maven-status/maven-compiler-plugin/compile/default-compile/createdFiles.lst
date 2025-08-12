@@ -1,0 +1,14 @@
+com\ejercicio\microservicio\model\PaymentMethod.class
+com\ejercicio\microservicio\controller\UsersController.class
+com\ejercicio\microservicio\model\Notifications.class
+com\ejercicio\microservicio\service\KafkaProducerService.class
+com\ejercicio\microservicio\service\KafkaConsumerService.class
+com\ejercicio\microservicio\MicroservicioApplication.class
+com\ejercicio\microservicio\model\PaymentMethod$Tipo.class
+com\ejercicio\microservicio\model\User.class
+com\ejercicio\microservicio\service\UserService.class
+com\ejercicio\microservicio\service\GlobalExceptionHandler.class
+com\ejercicio\microservicio\model\Addresses.class
+com\ejercicio\microservicio\repository\UserRepository.class
+com\ejercicio\microservicio\config\SwaggerConfig.class
+com\ejercicio\microservicio\model\Preferences.class
